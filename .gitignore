@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (download separately)
+models/
+*.pt
+*.onnx
+vosk-model-*/
+
+# YOLO training artifacts
+runs/
+yolov8n.pt
+
+# Generated training data (regenerate via generate_yolo_data.py)
+yolo_dataset/
+synthetic_data/
+
+# Runtime artifacts
+recordings/
+*.wav
+*.mp3
+tts_bench_out/
+vision_eval_*/
+*.log
+
+# Evaluation outputs
+results/
+*.json
+!evaluation/**/example_*.json  
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/

@@ -1,0 +1,34 @@
+# Core GUI & async
+PyQt5>=5.15
+pynput>=1.7
+
+# Audio
+pyaudio>=0.2.11
+edge-tts>=6.1
+SpeechRecognition>=3.10
+
+# Speech recognition (offline)
+vosk>=0.3.45
+
+# LLM
+ollama>=0.1.7
+requests>=2.28
+
+# Computer vision & robotics
+opencv-python>=4.8
+ultralytics>=8.0
+numpy>=1.24
+pybullet>=3.2.5
+
+# ML utilities (for LID self-training experiments)
+scikit-learn>=1.3
+librosa>=0.10
+soundfile>=0.12
+
+# Data analysis (for evaluation scripts)
+pandas>=2.0
+matplotlib>=3.7
+tqdm>=4.65
+
+# Optional: offline TTS experiment
+# TTS>=0.22       # Coqui-TTS, install only if running en_ch_TTS.py
